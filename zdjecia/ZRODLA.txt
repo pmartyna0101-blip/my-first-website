@@ -1,6 +1,3 @@
 Zdjęcia zastępcze z serwisu StockSnap, licencja CC0 (można używać komercyjnie, bez podpisu).
 Nie przedstawiają Kołobrzegu, Warszawy ani prawdziwych ofert. Docelowo do podmiany na własne.
 Czcionka: Host Grotesk, licencja SIL Open Font License.
-
-Portrety w folderze "portrety": osoby nieistniejące, wygenerowane przez AI (StyleGAN2, Karras i in., thispersondoesnotexist.com).
-Tylko na potrzeby zadania. Przed użyciem komercyjnym podmienić na własne zdjęcia.
